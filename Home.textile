@@ -1,0 +1,104 @@
+
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Swaraj - Musician</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f9f9f9;
+            color: #333;
+        }
+
+        header {
+            background-color: #333;
+            color: #fff;
+            padding: 1em;
+            text-align: center;
+        }
+
+        section {
+            padding: 2em;
+        }
+
+        h2 {
+            color: #555;
+        }
+
+        p {
+            color: #777;
+        }
+
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        ul li {
+            display: inline-block;
+            margin-right: 10px;
+        }
+
+        a {
+            color: #3366cc;
+            text-decoration: none;
+        }
+
+        footer {
+            background-color: #333;
+            color: #fff;
+            padding: 1em;
+            text-align: center;
+            position: fixed;
+            bottom: 0;
+            width: 100%;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Swaraj</h1>
+        <p>Musician</p>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>Welcome to my official website! I'm passionate about creating music that resonates with emotions and experiences.</p>
+    </section>
+
+    <section>
+        <h2>My Music</h2>
+        <p>Check out my latest tracks and albums. Feel free to explore and immerse yourself in the world of my music.</p>
+        <!-- Add links or embeds to your music here -->
+    </section>
+
+    <section>
+        <h2>Contact</h2>
+        <p>Stay connected! Reach out to me through [YourEmail] or follow me on social media:</p>
+        
+        <!-- Add your social media links -->
+        <ul>
+            <li><a href="[YourInstagram]" target="_blank">Instagram</a></li>
+            <li><a href="[YourFacebook]" target="_blank">Facebook</a></li>
+            <li><a href="[YourTwitter]" target="_blank">Twitter</a></li>
+        </ul>
+        
+        <!-- Add your Linktree or other links -->
+        <p>Explore more on Linktree: <a href="[YourLinktree]" target="_blank">Linktree</a></p>
+    </section>
+
+    <footer>
+        &copy; 2024 Swaraj - Musician
+    </footer>
+
+</body>
+</html>
+```
+
